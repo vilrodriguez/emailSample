@@ -1,0 +1,1 @@
+Static 700px HTML Email Template
